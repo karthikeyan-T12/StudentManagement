@@ -3,7 +3,7 @@
         <property name="jakarta.persistence.jdbc.driver">org.postgresql.Driver</property>
         <property name="jakarta.persistence.jdbc.url">jdbc:postgresql://localhost:5432/StudentManage</property>
         <property name="jakarta.persistence.jdbc.user">postgres</property>
-        <property name="jakarta.persistence.jdbc.password">2029.s.engg</property>
+        <property name="jakarta.persistence.jdbc.password">password</property>
         <property name="hibernate.hbm2ddl.auto">update</property>
         <mapping class="com.StudentsManager.StudentsDetail"/>
     </session-factory>

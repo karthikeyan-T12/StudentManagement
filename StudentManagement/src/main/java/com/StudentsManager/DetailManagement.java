@@ -21,14 +21,14 @@ public class DetailManagement
         SD1.setId(sc.nextInt());
         sc.nextLine();
 
-        System.out.println("enter the name of the student you want to add");
+        System.out.println("enter student name");
         SD1.setname(sc.nextLine());
 
-        System.out.println("enter the age of the student you want to add");
+        System.out.println("enter student age");
         SD1.setage(sc.nextInt());
         sc.nextLine();
 
-        System.out.println("enter the department of the student you want to add");
+        System.out.println("enter student dept");
         SD1.setdepartment(sc.nextLine());
 
 
@@ -49,7 +49,7 @@ public class DetailManagement
                 .getResultList();
         if(Stlist.isEmpty())
         {
-            System.out.println("no student found");
+            System.out.println("No student record where  found");
         }
         else
         {
@@ -70,7 +70,7 @@ public class DetailManagement
         StudentsDetail sfind = S3.find(StudentsDetail.class, id);
         if(sfind == null)
         {
-            System.out.println("student not found");
+            System.out.println("No student record where  found");
         }
         else
         {
@@ -93,7 +93,7 @@ public class DetailManagement
 
         if (student == null)
         {
-            System.out.println("Student not found");
+            System.out.println("No student record where  found");
         }
         else
         {
@@ -116,7 +116,7 @@ public class DetailManagement
     }
     public void deleteSTudent()
     {
-        System.out.println("Please enter Student ID you want to delete");
+        System.out.println("enter Student ID you want to delete");
         int id = sc.nextInt();
         Session S4 = sf.openSession();
         Transaction T4 = S4.beginTransaction();
@@ -124,7 +124,7 @@ public class DetailManagement
         if(sremove == null)
         {
             System.out.println("========================================");
-            System.out.println("student not found");
+            System.out.println("No student record where  found");
             System.out.println("========================================");
         }
         else
